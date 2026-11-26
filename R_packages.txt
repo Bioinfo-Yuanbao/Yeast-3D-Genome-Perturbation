@@ -1,0 +1,9 @@
+GENOVA
+bedtoolsr
+ggplot2
+ggpubr
+ggthemes
+gridExtra
+gtools
+openxlsx
+reshape2
