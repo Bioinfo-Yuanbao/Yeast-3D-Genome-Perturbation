@@ -4,3 +4,4 @@ matplotlib
 scipy
 openpyxl
 scikit-misc
+torch>=2.3

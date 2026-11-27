@@ -4,3 +4,4 @@
 *.md text eol=lf
 *.txt text eol=lf
 *.fna -text
+*.pt -text

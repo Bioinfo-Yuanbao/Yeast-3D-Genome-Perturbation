@@ -41,3 +41,7 @@ tables/
 *.pth
 *.ckpt
 *.safetensors
+
+# Pretrained RNA prediction models
+!/06_deep_learning/weights/no_hic.pt
+!/06_deep_learning/weights/combined.pt
